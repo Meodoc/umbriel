@@ -194,8 +194,9 @@ natural_scroll = true
 "Mod+Q"              = { action = "window-close", repeat = false }
 "Mod+Escape"         = "session-quit"
 "Mod+Shift+Escape"   = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
-"Print"              = { action = "spawn:noctalia msg screenshot-fullscreen", repeat = false }
-"Alt+Print"          = { action = "spawn:noctalia msg screenshot-region", repeat = false }
+"Mod+Print"          = { action = "spawn:noctalia msg screenshot-fullscreen", repeat = false }
+"Mod+Alt+Print"      = { action = "spawn:noctalia msg screenshot-region", repeat = false }
+"Mod+Shift+S"        = { action = "spawn:noctalia msg screenshot-region", repeat = false }
 "Mod+Shift+question" = { action = "cheatsheet-toggle", repeat = false }
 
 "Mod+Return"        = { action = "spawn:alacritty",                               repeat = false }
