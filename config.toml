@@ -279,6 +279,7 @@ natural_scroll = true
 "Mod+F1"            = { action = "workspace-set-layout scrolling", repeat = false }
 "Mod+F2"            = { action = "workspace-set-layout dwindle",   repeat = false }
 "Mod+F3"            = { action = "workspace-set-layout master",    repeat = false }
+"Mod+F4"            = { action = "workspace-set-layout stacking",  repeat = false }
 "Mod+M"             = { action = "spawn noctalia msg bar-toggle \"$(umbriel workspaces --json | jq -r '.[] | select(.focused).output')\"", repeat = false }
 "Mod+Shift+M"       = { action = "spawn noctalia msg bar-toggle",  repeat = false }
 
