@@ -83,6 +83,10 @@ position = [-5120, -120]
 scale = 1.0
 vrr = "fullscreen"
 hdr = "auto"
+[output.DP-2.layout]
+mode = "scrolling"
+[output.DP-2.layout.scrolling]
+default_extent_fraction = 0.3
 
 # Work montitor (multi-monitor) left
 [output.DP-5]
