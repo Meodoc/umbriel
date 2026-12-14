@@ -259,6 +259,14 @@ natural_scroll = true
 "Mod+Ctrl+Shift+J"     = "column-move-to-output-up"
 "Mod+Ctrl+Shift+K"     = "column-move-to-output-down"
 "Mod+Ctrl+Shift+L"     = "column-move-to-output-right"
+"Mod+Ctrl+Shift+Alt+Left"  = "workspace-move-to-output-left"
+"Mod+Ctrl+Shift+Alt+Up"    = "workspace-move-to-output-up"
+"Mod+Ctrl+Shift+Alt+Right" = "workspace-move-to-output-down"
+"Mod+Ctrl+Shift+Alt+Down"  = "workspace-move-to-output-right"
+"Mod+Ctrl+Shift+Alt+H"     = "workspace-move-to-output-left"
+"Mod+Ctrl+Shift+Alt+J"     = "workspace-move-to-output-up"
+"Mod+Ctrl+Shift+Alt+K"     = "workspace-move-to-output-down"
+"Mod+Ctrl+Shift+Alt+L"     = "workspace-move-to-output-right"
 
 # Window state and layout
 "Mod+T"             = { action = "window-toggle-floating",       repeat = false }
