@@ -213,7 +213,7 @@ natural_scroll = true
 
 "Mod+Return"        = { action = "spawn alacritty",                               repeat = false }
 "Mod+D"             = { action = "spawn fuzzel",                                  repeat = false }
-"Mod+E"             = { action = "spawn nautilus",                                repeat = false }
+"Mod+E"             = { action = "spawn luciole",                                 repeat = false }
 "Mod+Shift+E"       = { action = "spawn alacritty -e yazi",                       repeat = false }
 "Mod+B"             = { action = "spawn zen-browser",                             repeat = false }
 "Mod+Shift+B"       = { action = "spawn zen-browser --blank-window",              repeat = false }
