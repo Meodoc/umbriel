@@ -68,9 +68,17 @@ scale = 1.0
 vrr = "fullscreen"
 hdr = "auto"
 
-# Vienna home monitor (AOC)
-[output.DP-1]
+# Vienna home main monitor (AOC)
+[output.DP-8]
 mode = "1920x1080@120.000"
+position = [3840, 60]
+scale = 1.0
+vrr = "fullscreen"
+hdr = "auto"
+
+# Vienna home side monitor (acer)
+[output.DP-7]
+mode = "1920x1080@60.000"
 position = [1920, 60]
 scale = 1.0
 vrr = "fullscreen"
@@ -97,12 +105,12 @@ vrr = "fullscreen"
 hdr = "auto"
 
 # Work montitor (multi-monitor) right
-[output.DP-7]
-mode = "2560x1440@120.000"
-position = [-5120, -124]
-scale = 1.0
-vrr = "fullscreen"
-hdr = "auto"
+#[output.DP-7]
+#mode = "2560x1440@120.000"
+#position = [-5120, -124]
+#scale = 1.0
+#vrr = "fullscreen"
+#hdr = "auto"
 
 # KHG beamer
 [output.HDMI-A-1]
