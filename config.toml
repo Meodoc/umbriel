@@ -245,8 +245,8 @@ natural_scroll = true
 "Mod+Shift+Down"  = "output-focus-down"
 "Mod+Shift+Right" = "output-focus-right"
 "Mod+Shift+H"     = "output-focus-left"
-"Mod+Shift+J"     = "output-focus-up"
-"Mod+Shift+K"     = "output-focus-down"
+"Mod+Shift+J"     = "output-focus-down"
+"Mod+Shift+K"     = "output-focus-up"
 "Mod+Shift+L"     = "output-focus-right"
 "Mod+asciicircum" = "workspace-focus-last"
 
