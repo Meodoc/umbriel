@@ -1,0 +1,69 @@
+# ==============================================================================
+# Outputs
+
+# Outputs are machine-specific. Run `umbriel outputs` to find names and modes.
+# https://docs.noctalia.dev/umbriel/outputs/
+
+[output.eDP-1]
+mode = "1920x1200@60.003"
+position = [0, 0]
+scale = 1.0
+vrr = "fullscreen"
+hdr = "auto"
+
+# Vienna home main monitor (AOC)
+[output.DP-8]
+mode = "1920x1080@120.000"
+position = [3840, 60]
+scale = 1.0
+vrr = "fullscreen"
+hdr = "auto"
+
+# Vienna home side monitor (acer)
+[output.DP-7]
+mode = "1920x1080@60.000"
+position = [1920, 60]
+scale = 1.0
+vrr = "fullscreen"
+hdr = "auto"
+
+# Work monitor (wide screen)
+[output.DP-2]
+mode = "5120x1440@59.977"
+position = [-5120, -120]
+scale = 1.0
+vrr = "fullscreen"
+hdr = "auto"
+[output.DP-2.layout]
+mode = "scrolling"
+[output.DP-2.layout.scrolling]
+default_extent_fraction = 0.3
+
+# Work montitor (multi-monitor) left
+[output.DP-5]
+mode = "2560x1440@120.000"
+position = [-2560, -124]
+scale = 1.0
+vrr = "fullscreen"
+hdr = "auto"
+
+# Breiningsham home montior (ASUS)
+[output."Ancor Communications Inc VE248 DCLMQS023250"]
+mode = "1920x1080@60.000"
+position = [0, -1080]
+scale = 1.0
+vrr = "fullscreen"
+hdr = "auto"
+
+# Work montitor (multi-monitor) right
+#[output.DP-7]
+#mode = "2560x1440@120.000"
+#position = [-5120, -124]
+#scale = 1.0
+#vrr = "fullscreen"
+#hdr = "auto"
+
+# KHG beamer
+[output.HDMI-A-1]
+position = [0, 0]
+scale = 1.0
